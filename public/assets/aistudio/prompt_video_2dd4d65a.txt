@@ -1,0 +1,167 @@
+PROMPS Y URLS PDFs DEL VÍDEO
+CANAL: JOAQUÍN BARBERÁ
+
+
+URL PDF de CIENCIAS: https://www.colegiosanbuenaventura.es/wp-content/uploads/2020/01/Tema-13-Microorganismos-y-formas-acelulares_compressed.pdf
+
+URL PDF de HISTORIA: url: https://www.sabuco.com/historia/Reconquista1.pdf
+
+=====================================
+
+PROMPT ANIMACIÓN INVASIÓN VIRAL - BACHILLER
+Actúa como un diseñador de visualización científica, educador de biología y desarrollador frontend experto en gráficos 2D (HTML5 Canvas y JavaScript). Analiza el documento adjunto sobre el proceso de invasión viral y crea un único archivo HTML autocontenido (con CSS y JS integrados, sin dependencias externas locales) que renderice una animación 2D interactiva y educativa.
+
+1. Adaptación Pedagógica al Documento Adjunto (Nivel Secundaria / Divulgación):
+- Extrae del documento las fases principales de la infección viral y los mecanismos descritos, pero redáctalos con un lenguaje claro, cercano y didáctico adecuado para estudiantes de secundaria o público general.
+- Mantén el rigor de los nombres clave que aparezcan en el texto (ej. espículas, receptores, membrana celular, núcleo, material genético ARN/ADN, ribosomas), explicando brevemente qué función cumple cada uno de forma sencilla.
+- Divide la animación en capítulos secuenciales claros (por ejemplo: 1. Fijación, 2. Entrada en la célula, 3. Liberación del material genético, 4. Multiplicación, 5. Ensamblaje y salida), ajustándolos exactamente al contenido del archivo adjunto.
+
+2. Estilo Visual Didáctico (Ilustración Científica Clara):
+- Usa una paleta de colores amigable, vibrante y de alto contraste, estilo ilustración educativa moderna: membrana celular con bicapa lipídica estilizada, citoplasma suave, núcleo bien diferenciado y partículas virales con formas reconocibles.
+- Implementa movimientos orgánicos y comprensibles: flotación suave, deformación flexible de la membrana al entrar el virus y señales visuales (destellos o flechas animadas) que ayuden a entender cada acción molecular.
+- Etiquetas en el lienzo: Dibuja las etiquetas anatómicas con líneas señaladoras directamente dentro del <canvas> (no como HTML externo) para que se vean con nitidez y queden incluidas si se exporta el vídeo. Añade un botón para mostrar u ocultar estas etiquetas.
+
+3. Narración por Voz (Web Speech API):
+- Integra un narrador automático en español utilizando la API nativa del navegador (window.speechSynthesis).
+- Al entrar en cada nueva fase de la animación, el narrador debe leer en voz alta la explicación didáctica correspondiente a esa etapa, sincronizando el ritmo con la escena.
+- Añade en la interfaz un interruptor de "Voz ON/OFF", un selector de voz (si el navegador dispone de varias en español) y un pequeño indicador visual de audio activo.
+
+4. Controles de Estudio y Exportación a Vídeo (MP4 / WebM):
+- Panel de guía didáctica lateral o inferior que muestre el título de la etapa actual, el texto explicativo (el mismo que lee la voz) y una barra de progreso dividida por fases.
+- Controles de reproducción: Play / Pausa, Reiniciar, botones de "Fase Anterior" / "Siguiente Fase" y selector de velocidad (0.5x, 1x, 1.5x).
+- Grabación de vídeo: Incluye un botón "Grabar Vídeo" con indicador "REC" usando canvas.captureStream(60) y MediaRecorder. La grabación debe capturar el lienzo 2D limpio (con sus etiquetas internas, pero sin los botones de la interfaz) y descargar automáticamente el archivo en formato MP4 (o WebM de alta calidad como respaldo según soporte del navegador).
+
+5. Calidad Técnica:
+- Diseño responsivo que escale el canvas con devicePixelRatio para máxima nitidez en cualquier pantalla, sin errores de sintaxis y funcionando a 60 FPS fluidos.
+
+====================================
+
+PROMPT ANIMACIÓN 3D CONSTRUCCIÓN TORRE EIFEL
+Actúa como un desarrollador experto en gráficos 3D, WebGL y visualización arquitectónica. Crea un único archivo HTML autocontenido (con CSS y JavaScript integrados, cargando Three.js y OrbitControls desde un CDN) que renderice una animación 3D interactiva del proceso de construcción de la Torre Eiffel (1887-1889) con estética de maqueta arquitectónica / blueprint técnico.
+
+1. Estilo Visual (Maqueta Arquitectónica / Blueprint):
+- Fondo y suelo: Crea una cuadrícula técnica infinita (grid) sobre un plano con textura sutil de papel de plano arquitectónico.
+- Materiales de la torre: Combina mallas sólidas semitransparentes en tonos azul cian/blanco técnico con líneas de contorno (EdgesGeometry / Wireframe) brillantes para resaltar la ingeniería de celosías de hierro forjado.
+- Ciclo de día y noche: Implementa una iluminación dinámica que transicione suavemente entre modo "Plano de día" (fondo claro/azul técnico, sombras suaves) y modo "Plano nocturno" (fondo azul marino profundo, vigas con brillo sutil tipo neón técnico y balizas de luz en las plataformas). Añade un interruptor en la interfaz para alternar manualmente o dejarlo automático según el progreso.
+
+2. Arquitectura y Grúas Animadas:
+- Modela proceduralmente las 4 patas curvas, los arcos inferiores, la 1ª plataforma (57 m), la 2ª plataforma (115 m), el tramo superior y la cúspide con antena (300 m).
+- Grúas de vapor (Grúas Creeper): Añade grúas móviles en color naranja/ámbar de contraste que asciendan por las guías internas de las patas a medida que sube la construcción, elevando y posicionando las secciones de vigas.
+
+3. Etiquetas de Datos Técnicos (Anotaciones 3D):
+- Proyecta etiquetas HTML flotantes sincronizadas con coordenadas 3D (usando proyección de cámara) con líneas guía que señalen hitos clave conforme aparecen: "Cimientos hidráulicos (1887)", "1ª Plataforma - 57 m", "2ª Plataforma - 115 m", "Cúspide - 300 m (Marzo 1889)" y "18.038 piezas de hierro". Permite ocultarlas o mostrarlas desde el menú.
+
+4. Animación, Controles y Exportación de Vídeo:
+- Secuencia en 5 fases fluidas con movimiento orbital automático de cámara (anulable en cualquier momento con el ratón vía OrbitControls).
+- Panel de control flotante con diseño minimalista de plano técnico:
+  * Línea de tiempo (slider 0% - 100%), botones de Play/Pausa y Reiniciar.
+  * Interruptores para "Ciclo Día/Noche" y "Mostrar Etiquetas".
+  * Botón "Grabar Vídeo": Usa la API nativa MediaRecorder sobre el canvas de Three.js (con preserveDrawingBuffer: true) para capturar la animación en tiempo real y descargar automáticamente el archivo de vídeo (WebM/MP4 compatible) al detener la grabación, mostrando un indicador rojo de "REC" mientras graba.
+
+Asegúrate de que el código sea limpio, libre de errores, maneje el redimensionamiento de pantalla y mantenga 60 FPS fluidos.
+
+================================
+
+
+PROMPT SHORT STICKMAN
+Actúa como un creador de contenido histórico viral, animador 2D y desarrollador experto en HTML5 Canvas y JavaScript. Analiza el documento adjunto sobre el reinado de los Reyes Católicos y el final de la Reconquista, y crea un único archivo HTML autocontenido (con CSS y JS integrados, sin dependencias externas) que genere una animación explicativa estilo "YouTube Shorts / TikTok" protagonizada por personajes tipo stickman (muñecos de palitos expresivos).
+
+1. Formato Vertical (9:16) y Ritmo Dinámico:
+- Configura el lienzo principal (<canvas>) con una proporción vertical estricta de 9:16 (por ejemplo, resolución interna de 1080x1920 px escalada visualmente a la altura de la pantalla) centrada en un fondo oscuro tipo estudio.
+- Diseña la historia con un ritmo ágil, visual y entretenido de entre 45 y 60 segundos, dividido en escenas cortas con transiciones rápidas (barridos, zoom dinámico o cambios de plano) que mantengan la atención como en un vídeo vertical de divulgación.
+
+2. Fidelidad al Documento Adjunto y Guion:
+- Extrae los hechos clave, fechas, alianzas y batallas o capitulaciones descritas en el documento adjunto (por ejemplo: la unión dinástica de Isabel de Castilla y Fernando de Aragón, la guerra contra el Reino Nazarí de Granada, Boabdil, la toma de Granada en 1492 y el fin de la Reconquista, ajustándote estrictamente a lo que diga tu texto).
+- Redacta un guion narrativo directo, con gancho inicial ("hook") en los primeros 3 segundos y frases cortas con mucho ritmo.
+
+3. Estilo Visual Stickman y Escenografía (Dibujado dentro del Canvas):
+- Personajes Stickman con personalidad: Dibuja mediante código en el canvas a Isabel y Fernando (con coronas, capas reales en rojo/dorado y expresiones faciales dinámicas en los ojos y cejas), a Boabdil y a soldados/emisarios con cascos, escudos, estandartes o pergaminos según la escena.
+- Anima sus extremidades con cinemática fluida: gestos al hablar, señalar mapas, firmar tratados, entregar llaves de la ciudad o celebrar.
+- Escenarios minimalistas pero reconocibles: Un mapa estilizado de la Península Ibérica que cambia de color según el avance territorial, siluetas de castillos, murallas y la Alhambra de Granada al fondo.
+- Subtítulos dinámicos estilo Short: Dibuja dentro del propio <canvas> (en el tercio inferior, sin tapar a los personajes) subtítulos grandes, de alto contraste (texto blanco con borde negro grueso y palabras clave resaltadas en amarillo/dorado) sincronizados con cada frase que se está narrando.
+
+4. Narración por Voz Sincronizada (Web Speech API):
+- Utiliza window.speechSynthesis en español con un ritmo ligeramente dinámico (rate: 1.05 - 1.1) para narrar el guion escena por escena.
+- Sincroniza el cambio de escena con la duración de la locución: la animación no debe pasar a la siguiente escena hasta que el narrador termine de leer la frase actual (con un respaldo de temporizador automático por si la voz está silenciada).
+
+5. Controles Externos y Exportación a Vídeo:
+- Coloca los controles fuera del área del canvas 9:16 (en una barra inferior o lateral) para no ensuciar el vídeo:
+  * Botón de Reproducir / Pausar y Reiniciar desde el principio.
+  * Interruptor de Voz ON/OFF y selector de voz en español.
+  * Botón "Grabar Short (Vídeo)": Usa canvas.captureStream(60) y MediaRecorder para grabar exclusivamente el lienzo 9:16 (incluyendo los stickman, el mapa y los subtítulos integrados) y descargar automáticamente el archivo al finalizar (en MP4 o WebM de alta calidad). Incluye un botón extra "Grabar ciclo completo automáticamente" que reinicie la animación, inicie la grabación y la detenga sola al terminar la última escena.
+
+Asegúrate de que el código no tenga errores de sintaxis, gestione bien el renderizado a 60 FPS y las proporciones exactas de 1080x1920 para que el archivo descargado esté listo para subir directamente a Shorts, Reels o TikTok.
+
+
+=========================================
+
+PROMPT ANIMACIÓN 3D Three.js COCHE ELÉCTRICO
+Actúa como un artista técnico 3D senior, ingeniero automotriz y desarrollador experto en Three.js y WebGL. Crea un único archivo HTML autocontenido (con CSS y JavaScript integrados, cargando Three.js, OrbitControls y RoomEnvironment desde un CDN oficial como esm.sh o unpkg) que renderice una animación 3D fotorrealista del proceso de ensamblaje de un coche eléctrico moderno sobre una plataforma tipo "skateboard".
+
+1. Calidad Gráfica Fotorrealista e Iluminación de Estudio:
+- Renderizador PBR: Configura WebGLRenderer con antialias: true, mapeo de tonos ACESFilmicToneMapping, sombras suaves (PCFSoftShadowMap) y resolución adaptada a devicePixelRatio.
+- Iluminación Ambiental (IBL): Genera un mapa de entorno procedural usando RoomEnvironment y PMREMGenerator para lograr reflejos realistas sobre las superficies metálicas, el cristal y la pintura automotriz. Añade luces direccionales de estudio (luz principal, luz de relleno fría y luz de contra/borde) más una luz puntual interna sutil para iluminar el tren motriz y los circuitos durante el montaje.
+- Texturas Procedurales Detalladas: Crea funciones en Canvas 2D que generen mapas de textura dinámicos (map, roughnessMap, bumpMap) para:
+  * Fibra de carbono tejida en elementos estructurales.
+  * Textura rugosa y patrón de banda de rodadura en los neumáticos.
+  * Celdas de batería de ion-litio con acabado metálico cepillado y busbars de cobre brillante.
+  * Pintura automotriz tricapa (MeshPhysicalMaterial con clearcoat: 1.0 y clearcoatRoughness: 0.05) para la carrocería.
+
+2. Modelado Procedural de Componentes del Coche Eléctrico:
+Construye geométricamente (sin modelos externos) las piezas clave bien diferenciadas y detalladas:
+- Fase 1 - Chasis "Skateboard" y Suspensión: Bastidor de aluminio extruido, brazos de suspensión de doble horquilla, discos de freno ventilados con pinzas de color contraste y ruedas completas.
+- Fase 2 - Paquete de Baterías (Battery Pack): Bandeja inferior reforzada, módulos de celdas de litio organizados en matriz, placas de refrigeración líquida con tubos en azul/naranja y cableado de alto voltaje naranja brillante.
+- Fase 3 - Motores Eléctricos e Inversores (Dual Motor AWD): Unidades motrices delantera y trasera con carcasa de aluminio aleteada, bobinados internos de cobre visibles, ejes de transmisión e inversor superior.
+- Fase 4 - Habitáculo e Interior: Piso plano, asientos deportivos minimalistas, volante y salpicadero con pantalla central iluminada.
+- Fase 5 - Carrocería Aerodinámica y Cristales: Carrocería tipo crossover/sedán aerodinámico con faros LED emisivos (Bloom/Emissive) y techo panorámico de cristal tintado semitransparente (MeshPhysicalMaterial con transmission/opacity) que permita seguir apreciando los componentes internos incluso con el coche terminado.
+
+3. Animación de Ensamblaje e Interactividad:
+- Secuencia fluida: Las piezas deben entrar en escena desde diferentes ángulos (elevándose desde abajo o descendiendo suavemente con interpolación cúbica/easing) encajando con precisión mecánica en el chasis.
+- Modo Vista Explosionada (Exploded View): Añade un botón o deslizador adicional para separar radialmente las capas del coche en cualquier momento y examinar su interior.
+- Etiquetas Técnicas 3D: Anotaciones flotantes sincronizadas que identifiquen cada componente al montarse ("Chasis de Aluminio", "Batería 800V", "Motor Síncrono", "Inversor", "Carrocería Aerodinámica"), con opción para ocultarlas.
+- Cámara: Órbita cinematográfica suave que acompaña cada fase de montaje, permitiendo control libre total con el ratón (OrbitControls con amortiguación).
+
+4. Interfaz Minimalista y Grabación de Vídeo:
+- Panel de control limpio en la parte inferior con:
+  * Línea de tiempo interactiva (0% - 100%), Play/Pausa, Reiniciar y botones de salto por fase.
+  * Interruptores para "Vista Explosionada", "Carrocería Transparente (Rayos X)" y "Etiquetas".
+  * Botón "Grabar Vídeo": Implementa canvas.captureStream(60) y MediaRecorder (con preserveDrawingBuffer: true) para grabar el lienzo 3D en tiempo real con un indicador "REC" y descargar automáticamente el vídeo (MP4/WebM de alta calidad) al finalizar.
+
+Asegúrate de que el código sea modular, esté libre de errores de importación de módulos ES y mantenga 60 FPS fluidos.
+
+============================================
+
+
+
+PROMPT ANIMACIÓN 3D Three.js PERSONAJES ARTICULADOS
+Actúa como un especialista en visualización médica 3D, instructor de primeros auxilios y desarrollador experto en Three.js y WebGL. Crea un único archivo HTML autocontenido (con CSS y JavaScript integrados, cargando Three.js, OrbitControls y RoomEnvironment desde un CDN oficial como esm.sh o unpkg) que renderice una animación 3D fotorrealista y formativa de la Maniobra de Heimlich (compresiones abdominales) en un adulto consciente.
+
+1. Calidad Fotorrealista e Iluminación de Estudio (PBR):
+- Renderizador: Configura WebGLRenderer con antialias: true, ACESFilmicToneMapping, sombras suaves (PCFSoftShadowMap) y ajuste automático a devicePixelRatio.
+- Entorno e Iluminación: Usa RoomEnvironment con PMREMGenerator para generar reflejos ambientales realistas sobre un escenario de estudio médico minimalista (suelo con cuadrícula sutil y fondo degradado limpio). Añade iluminación de tres puntos (luz principal cálida, luz de relleno fría y luz de contra) para resaltar el volumen de los cuerpos.
+- Materiales de Maniquí Biomecánico: Construye dos figuras humanas articuladas mediante jerarquías de grupos (pelvis -> columna/torso -> cuello/cabeza -> hombros -> codos -> manos -> caderas -> rodillas -> pies) con proporciones anatómicas realistas. Aplica materiales PBR detallados: acabado tipo silicona mate/polímero médico de alta densidad en tonos neutros diferenciados para el auxiliador (ej. azul cobalto/grafito) y la víctima (ej. marfil/gris claro), con articulaciones metálicas cepilladas.
+
+2. Anatomía Interna Interactiva (Modo Rayos X):
+- En el torso de la víctima, modela de forma estilizada pero anatómicamente clara:
+  * La caja torácica semitransparente.
+  * Los pulmones (con animación de volumen), el diafragma (músculo en forma de cúpula debajo de los pulmones) y la tráquea.
+  * Un objeto extraño (bolo alimenticio en color ámbar/rojo) obstruyendo la tráquea superior.
+- Incluye un interruptor de "Vista Rayos X / Anatomía" que vuelva translúcida la piel/torso de la víctima (MeshPhysicalMaterial con transmisión/opacidad) para observar exactamente cómo el empujón hacia adentro y arriba eleva el diafragma, comprime los pulmones y expulsa la obstrucción por presión de aire.
+
+3. Fases Formativas de la Animación (4 Etapas Precisas):
+- Fase 1 - Evaluación y Señal Universal de Asfixia: La víctima lleva ambas manos a su garganta mostrando signos de obstrucción total de la vía aérea; el auxiliador se acerca para confirmar si puede hablar o toser.
+- Fase 2 - Posicionamiento Correcto: El auxiliador se sitúa detrás de la víctima, coloca una pierna entre las piernas de la víctima para tener base de apoyo estable, e inclina ligeramente el torso de la víctima hacia adelante.
+- Fase 3 - Colocación de las Manos: El auxiliador rodea la cintura de la víctima, cierra una mano en puño con el pulgar hacia adentro justo por encima del ombligo y por debajo del esternón (apófisis xifoides), y cubre el puño con la otra mano.
+- Fase 4 - Compresiones Abdominales (Hacia Adentro y Arriba): Ejecuta una serie de 5 compresiones firmes en forma de "J" (hacia adentro y hacia arriba). Sincroniza este movimiento con la elevación del diafragma interno, un flujo de partículas de aire ascendente en la tráquea y la expulsión del objeto en la quinta compresión.
+
+4. Etiquetas Técnicas, Narración por Voz y Controles:
+- Anotaciones 3D flotantes: Señala puntos clave ("Punto de presión: sobre el ombligo", "Diafragma", "Obstrucción traqueal", "Pie de apoyo entre piernas") con líneas guía y opción para ocultarlas.
+- Narrador por Voz (Web Speech API): Integra window.speechSynthesis en español para explicar cada fase en voz alta automáticamente al cambiar de etapa, con interruptor de Voz ON/OFF y selector de voz.
+- Cámara Cinematográfica + Control Libre: Ángulos dinámicos (vista general, primer plano de la colocación de las manos y vista lateral del vector de empuje) que ceden el control inmediatamente si el usuario mueve el ratón (OrbitControls).
+- Interfaz y Exportación a Vídeo:
+  * Panel inferior limpio con barra de progreso por fases, Play/Pausa, Reiniciar, botones de Fase Anterior/Siguiente, selector de velocidad (0.5x, 1x) e interruptor de "Vista Rayos X".
+  * Botón "Grabar Vídeo" (canvas.captureStream(60) + MediaRecorder con preserveDrawingBuffer: true) con indicador "REC" que descargue el vídeo en formato MP4/WebM al finalizar.
+
+Asegúrate de que la cinemática de los brazos y manos del auxiliador rodeando la cintura sea precisa sin atravesar la geometría del torso, y que el código funcione a 60 FPS sin errores de sintaxis.
+
+

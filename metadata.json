@@ -1,0 +1,8 @@
+{
+  "name": "Remix Memória RAM \u0026 Arrays JS — Animação Didática 2D",
+  "description": "Animação 2D interativa e narrada sobre a evolução dos Arrays na memória RAM (1945 a 1995) e a metáfora da estante numerada em JavaScript.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
